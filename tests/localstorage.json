@@ -1,0 +1,4 @@
+{
+  "authToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFkbWluX2lkIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzk3MjIzOTc5LCJleHAiOjE3OTk4MTU5Nzl9.pnzaGJCLE8ZQamunU5HgUCLcj0CrnlQvfdm6FfeP48Y",
+  "authTokenData": "{\"_id\":\"admin_id\",\"email\":\"admin@test.com\",\"role\":\"admin\",\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFkbWluX2lkIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzk3MjIzOTc5LCJleHAiOjE3OTk4MTU5Nzl9.pnzaGJCLE8ZQamunU5HgUCLcj0CrnlQvfdm6FfeP48Y\"}"
+}
